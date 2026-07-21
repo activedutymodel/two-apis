@@ -1,5 +1,5 @@
 body {
-  font-family: sans-serif;
+  font-family: 'Courier New', Courier, monospace;
   margin: 2rem;
   text-align: center;
 }
@@ -12,4 +12,25 @@ body {
 
 #result {
   margin-top: 2rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.country-card {
+  background-color: honeydew;
+  border: 1px solid black;
+  border-radius: 8px;
+  padding: 20px;
+  width: 220px;
+  text-align: center;
+}
+
+.country-card:hover {
+  background-color: rgb(37, 192, 216);
+}
+
+.country-card img {
+  border: 1px solid black;
 }
